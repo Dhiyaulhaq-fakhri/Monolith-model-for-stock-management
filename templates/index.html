@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Inventory Analytics</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="max-w-3xl mx-auto mt-20">
+
+        <div class="bg-white p-8 rounded-xl shadow">
+
+            <h1 class="text-3xl font-bold mb-2">
+                Smart Inventory Analytics
+            </h1>
+
+            <p class="text-gray-600 mb-6">
+                Upload CSV file to analyze product performance and demand trends.
+            </p>
+
+            {% if error %}
+
+            <div
+                class="mb-4
+                    p-4
+                    bg-red-100
+                    text-red-700
+                    rounded">
+
+                {{ error }}
+
+            </div>
+
+            {% endif %}
+
+            <form
+                action="/predict"
+                method="post"
+                enctype="multipart/form-data"
+                class="space-y-4"
+            >
+
+                <input
+                    type="file"
+                    name="file"
+                    accept=".csv"
+                    required
+                    class="block w-full border rounded p-2"
+                >
+
+                <button
+                    type="submit"
+                    class="bg-blue-600 text-white px-5 py-2 rounded hover:bg-blue-700"
+                >
+                    Analyze
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

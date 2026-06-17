@@ -1,0 +1,14 @@
+PRODUCT_NAME,status_produk,confidence,forecast_pct,trend,recommendation
+Es teh,KurangLaku,51.0,-21.75,Turun Tajam,Kurangi Restok
+Es teh melati,DeadStock,74.0,-15.58,Turun,Promo / Clearance
+Es teh apel,Aman,99.0,-9.73,Turun,Pertahankan
+Es teh leci,Aman,99.0,-12.33,Turun,Pertahankan
+Kopi kapal api,Aman,99.0,0.43,Stabil,Pertahankan
+Kopi good day,Aman,99.0,-28.1,Turun Tajam,Kurangi Pembelian
+Milo,Aman,91.3,1.66,Stabil,Pertahankan
+Mie jenewa,Aman,99.0,2.61,Stabil,Pertahankan
+Gyoza,Aman,91.3,-6.02,Turun,Pertahankan
+Wonton,Aman,97.0,-14.42,Turun,Pertahankan
+Dimsum,Aman,99.0,-12.35,Turun,Pertahankan
+Udang keju,Aman,99.0,11.87,Naik,Pertahankan
+Mac and cheese,Aman,99.0,-14.42,Turun,Pertahankan
