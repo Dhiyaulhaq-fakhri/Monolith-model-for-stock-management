@@ -24,6 +24,10 @@ def create_features(df):
         df["week_4"] -
         df["week_3"]
     )
+    
+    df["quarter"] = (
+        (df["month"] - 1) // 3
+    ) + 1
 
     return df
 
@@ -68,15 +72,25 @@ def predict_forecast(df):
             "min_4_week",
             "delta",
             "is_holiday",
-            "month"
+            "month",
+            "quarter"
         ]
     ]
 
-    df["forecast_pct"] = (
-        forecast_model.predict(
-            X_forecast
-        )
+    prediksi = forecast_model.predict(
+        X_forecast
     )
+    
+    df["forecast_next_week"] = prediksi
+
+    df["forecast_pct"] = (
+        (
+            df["forecast_next_week"]
+            - df["week_4"]
+        )
+        /
+        df["week_4"].replace(0, 1)
+    ) * 100
 
     df["forecast_pct"] = (
         df["forecast_pct"]
@@ -116,19 +130,50 @@ def create_trend(df):
 
 def recommendation(row):
 
-    if row["status_produk"] == "DeadStock":
-        return "Promo / Clearance"
+    status = row["status_produk"]
+    trend = row["trend"]
 
-    if row["status_produk"] == "KurangLaku":
-        return "Kurangi Restok"
+    if status == "Aman":
 
-    if row["forecast_pct"] > 20:
-        return "Tambah Stok"
+        if trend == "Naik Tajam":
+            return "Tambah Stok"
 
-    if row["forecast_pct"] < -20:
-        return "Kurangi Pembelian"
+        elif trend == "Naik":
+            return "Tambah Stok Bertahap"
 
-    return "Pertahankan"
+        elif trend == "Stabil":
+            return "Pertahankan"
+
+        elif trend == "Turun":
+            return "Kurangi Restok"
+
+        else:
+            return "Kurangi Pembelian"
+
+    elif status == "KurangLaku":
+
+        if trend in ["Naik", "Naik Tajam"]:
+            return "Pantau Permintaan"
+
+        elif trend == "Stabil":
+            return "Kurangi Restok"
+
+        elif trend == "Turun":
+            return "Promo Ringan"
+
+        else:
+            return "Clearance"
+
+    else:  # DeadStock
+
+        if trend in ["Naik", "Naik Tajam"]:
+            return "Evaluasi, Permintaan Mulai Naik"
+
+        elif trend == "Stabil":
+            return "Clearance"
+
+        else:
+            return "Stop Restok"
 
 
 def create_recommendation(df):

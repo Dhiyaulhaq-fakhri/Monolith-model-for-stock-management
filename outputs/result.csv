@@ -1,14 +1,21 @@
 PRODUCT_NAME,status_produk,confidence,forecast_pct,trend,recommendation
-Es teh,KurangLaku,51.0,-21.75,Turun Tajam,Kurangi Restok
-Es teh melati,DeadStock,74.0,-15.58,Turun,Promo / Clearance
-Es teh apel,Aman,99.0,-9.73,Turun,Pertahankan
-Es teh leci,Aman,99.0,-12.33,Turun,Pertahankan
-Kopi kapal api,Aman,99.0,0.43,Stabil,Pertahankan
-Kopi good day,Aman,99.0,-28.1,Turun Tajam,Kurangi Pembelian
-Milo,Aman,91.3,1.66,Stabil,Pertahankan
-Mie jenewa,Aman,99.0,2.61,Stabil,Pertahankan
-Gyoza,Aman,91.3,-6.02,Turun,Pertahankan
-Wonton,Aman,97.0,-14.42,Turun,Pertahankan
-Dimsum,Aman,99.0,-12.35,Turun,Pertahankan
-Udang keju,Aman,99.0,11.87,Naik,Pertahankan
-Mac and cheese,Aman,99.0,-14.42,Turun,Pertahankan
+Nike Air Force,Aman,99.0,-4.39,Stabil,Pertahankan
+Adidas Samba,Aman,99.0,3.5,Stabil,Pertahankan
+Converse Chuck Taylor,Aman,100.0,29.63,Naik Tajam,Tambah Stok
+Vans Old Skool,Aman,99.0,-8.12,Turun,Kurangi Restok
+New Balance 21,KurangLaku,51.0,38.89,Naik Tajam,Pantau Permintaan
+Puma Suede Classic,Aman,100.0,57.26,Naik Tajam,Tambah Stok
+Reebok Club C,Aman,99.0,139.26,Naik Tajam,Tambah Stok
+Skechers Go Walk,KurangLaku,51.0,-7.68,Turun,Promo Ringan
+Asics Gel Kayano,Aman,100.0,199.08,Naik Tajam,Tambah Stok
+Mizuno Wave Rider,Aman,98.0,298.77,Naik Tajam,Tambah Stok
+Nike Revolution,Aman,100.0,-10.61,Turun,Kurangi Restok
+Adidas Ultraboost,Aman,100.0,74.95,Naik Tajam,Tambah Stok
+Puma RS-X,Aman,92.3,498.16,Naik Tajam,Tambah Stok
+Converse Run Star Hike,Aman,54.0,1096.32,Naik Tajam,Tambah Stok
+Vans Knu Skool,Aman,100.0,74.95,Naik Tajam,Tambah Stok
+New Balance,KurangLaku,51.0,51.39,Naik Tajam,Pantau Permintaan
+Nike Zoom Vomero,Aman,54.0,1196.32,Naik Tajam,Tambah Stok
+Adidas Gazelle,Aman,99.0,-6.82,Turun,Kurangi Restok
+Puma Future Rider,Aman,98.0,298.77,Naik Tajam,Tambah Stok
+Skechers Arch Fit,Aman,99.0,-0.96,Stabil,Pertahankan
